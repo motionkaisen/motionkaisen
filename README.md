@@ -4,9 +4,9 @@ My goal: build AI one day.
 
 
 From india
-a 14 years developer i use vs code with cursor claude code and codex
+ I use vs code with cursor claude code and codex antigravity and jarvis
 
- I’m currently working on ...
+ I’m currently working on  A Gmae that you see on my project name GAME.py
 
 - 🌱 I’m currently learning in a learning stage.
 
