@@ -6,7 +6,7 @@ My goal: build AI one day.
 From india
  I use vs code with cursor claude code and codex antigravity and jarvis
 
- I’m currently working on  A Gmae that you see on my project name GAME.py
+ I’m currently working on  A Game that you see on my project name GAME.py
 
 - 🌱 I’m currently learning in a learning stage.
 
