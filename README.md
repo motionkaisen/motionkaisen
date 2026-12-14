@@ -1,26 +1,39 @@
-# Hi, I'm [Arjun] 👋
-I'm learning Python and Computer Science.
-My goal: build AI one day.
 
+# Hi, I'm Arjun 👋
 
-From india
- I use vs code with cursor claude code and codex antigravity and jarvis
+I'm a student from **India** currently learning **Python** and **Computer Science**.  
+My long-term goal is to build useful AI tools and applications.
 
- - 🌱 I’m currently learning in a learning stage.
+---
 
-- Iam Currently learning Python.
--Iam Working on a Chatbot.
+### 🔭 Currently Working On
+- **[MOTION-OX](https://github.com/motionkaisen/MOTION-OX)** — A coding AI assistant with both Terminal and Windows Desktop versions.  
+  Supports **Gemini API** and local **Ollama** models.
 
-**motionkaisen/motionkaisen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🌱 Currently Learning
+- Python (Intermediate)
+- Building AI tools and desktop applications
+- Game development with Ursina
 
-Here are some ideas to get you started:
+### 💻 Tools I Use
+`VS Code` · `Cursor` · `Claude` · `Codex` · `Anti-Gravity` · `Git` · `Python`
 
-- 🔭 I’m currently working on A Coding Chatbot that you see on my project name Motion-OX.pyand my MOTION-OX Repo.
-- 🌱 I’m currently learning Iam Currently learning Python.
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: Instagram= arjunsharma25150, G-mail=semtemgaming25@gmail.com
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 📂 Featured Projects
+
+| Project | Description | Tech |
+|---------|-------------|------|
+| **[MOTION-OX](https://github.com/motionkaisen/MOTION-OX)** | Coding AI Assistant (Terminal + Desktop App) | Python, PySide6, Gemini, Ollama |
+| **[MyFirstProject](https://github.com/motionkaisen/MyFirstProject)** | Collection of my early learning projects (includes a 3D game) | Python, Ursina |
+
+---
+
+### 📫 How to reach me
+- Instagram: [arjunsharma25150](https://instagram.com/arjunsharma25150)
+- Email: semtemgaming25@gmail.com
+
+---
+
+Thanks for visiting my profile!  
+Feel free to star the projects if you find them interesting.
