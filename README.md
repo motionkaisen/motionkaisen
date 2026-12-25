@@ -8,7 +8,7 @@ My long-term goal is to build useful AI tools and applications.
 
 ### 🔭 Currently Working On
 - **[MOTION-OX](https://github.com/motionkaisen/MOTION-OX)** — A coding AI assistant with both Terminal and Windows Desktop versions.  
-  Supports **Gemini API** and local **Ollama** models.
+  Supports **Gemini API**, **OpenAPI**, **NVIDIA** and local **Ollama** models.
 
 ### 🌱 Currently Learning
 - Python (Intermediate)
