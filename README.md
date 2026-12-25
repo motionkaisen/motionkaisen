@@ -31,7 +31,7 @@ My long-term goal is to build useful AI tools and applications.
 
 ### 📫 How to reach me
 - Instagram: [arjunsharma25150](https://instagram.com/arjunsharma25150)
-- Email: semtemgaming25@gmail.com
+- Email: demonkind25@gmail.com
 
 ---
 
